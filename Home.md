@@ -1,5 +1,18 @@
 # FRCInifiniteRecharge wiki #
 
+
+### Table of Contents
+[Introduction](#Introduction)
+
+[Subsystems](#Subsystems)
+
+[Commands](#Commands)
+
+[Controllers](#Controllers)
+
+[Testing](#Testing)
+
+
 ## Introduction ##
 Welcome to the FRCInifiniteRecharge wiki.
 
@@ -11,11 +24,14 @@ Welcome to the FRCInifiniteRecharge wiki.
 5. [[Subsystem: Climber]]
 6. [[Subsystem: Vision]] 
 
+
 ## Commands ##
 [[Commands]]
 
+
 ## Controllers ##
 [[Controllers]]
+
 
 ## Testing ##
 [[Testing]]
