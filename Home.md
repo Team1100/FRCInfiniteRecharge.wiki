@@ -15,7 +15,7 @@ Welcome to the FRCInifiniteRecharge wiki.
 [[Commands]]
 
 ## Controllers ##
-[[Controller]]
+[[Controllers]]
 
 ## Testing ##
 [[Testing]]
