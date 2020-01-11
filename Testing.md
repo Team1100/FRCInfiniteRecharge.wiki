@@ -1,0 +1,1 @@
+Info on the testing dashboard (info on debugging the robot)
