@@ -3,6 +3,6 @@ The ball intake acquires balls from the ground or human player station and feeds
 
 # Hardware Details about the BallIntake #
 1. Motors (3): 2 intake motor (left and right motors) and 1 handoff motor
-2. Sensor (color sensor or beam break)
+1. Sensor (color sensor or beam break)
 
 # Image of the BallIntake #
