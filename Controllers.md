@@ -1,4 +1,4 @@
-# List of button uses #
+# List of button commands #
 
 **Joystick (for driving related commands) - 4 inputs available**
 
