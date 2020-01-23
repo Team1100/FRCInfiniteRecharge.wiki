@@ -6,4 +6,4 @@ The testing dashboard consists of tabs, command groups and commands. Each tab co
 
 ## Example Testing Dashboard Image ## 
 
-[Link to image of a testing dashboard example](https://github.com/Team1100/FRCInfiniteRecharge/blob/master/doc/images/TestingDashboardExample.png)
+![Testing Dashboard Image](https://github.com/Team1100/FRCInfiniteRecharge/blob/master/doc/images/TestingDashboardExample.png)
