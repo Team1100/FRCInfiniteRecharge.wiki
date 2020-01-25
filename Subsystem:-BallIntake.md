@@ -3,6 +3,6 @@ The ball intake acquires balls from the ground or human player station and feeds
 
 # Hardware Details about the BallIntake #
 1. Motors (3): 2 intake motor (left and right motors) and 1 handoff motor
-1. Sensor (color sensor or beam break)
+1. Sensor (proximity) - https://github.com/REVrobotics/2m-Distance-Sensor
 
 # Image of the BallIntake #
