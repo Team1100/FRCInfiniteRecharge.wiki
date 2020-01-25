@@ -28,7 +28,14 @@ The REV Robotics example code has not been updated to work with the 2020 wpilib.
 https://www.sparkfun.com/datasheets/Sensors/Infrared/gp2y0a02yk_e.pdf
 
 ### Testing Results ###
-
+We decided to test the output voltage provided by the sensor when it was moved away from a yellow piece of paper. We used calipers and a vice to measure and hold things steady. Below are the results.
+yellow
+Format: Distance between sensor and target (cm): Output of sensor (V) 
+1. 2 cm:0.81,0.81
+1. 3 cm:1.60,1.63
+1. 4 cm:1.68,1.62
+1. 5 cm:1.55,1.57
+1. 6 cm:1.70,1.69
 
 ## MB1030 LV-MaxSonar-EZ3 Proximity Sensor ## 
 
