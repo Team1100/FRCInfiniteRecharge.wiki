@@ -12,15 +12,29 @@ The testing dashboard consists of tabs, command groups and commands. Each tab co
 
 
 # Proximity Sensor Testing #
-We worked on testing different proximity sensors for use in the ball intake.
-
-## Sparkfun Sharp GP2Y0A02YK0F Distance Sensor ##
-https://www.sparkfun.com/datasheets/Sensors/Infrared/gp2y0a02yk_e.pdf
+We worked on testing different proximity sensors for use in the ball intake. Below is information on the proximity sensors we tested.
 
 ## Rev Robotics 2M Proximity Sensor ##
+
+### Sensor Information ###
 https://github.com/REVrobotics/2m-Distance-Sensor
 
+### Testing Results ###
+The REV Robotics example code has not been updated to work with the 2020 wpilib. We attempted to try out the examples in a 2020 wpilib VSCode project, but the code failed to be deployed to the robot. There were errors at the portion were we tried to access the distance sensor on the I2C ports. Also, a lot of the code was underlined saying that it was using deprecated wpilib classes. We then read through the source code, but realized it wasn't making use of the I2C class, so it could not be easily ported to our current projects. We decided to test out other sensors.
+
+## Sparkfun Sharp GP2Y0A02YK0F Distance Sensor ##
+
+### Sensor Information ###
+https://www.sparkfun.com/datasheets/Sensors/Infrared/gp2y0a02yk_e.pdf
+
+### Testing Results ###
+
+
 ## MB1030 LV-MaxSonar-EZ3 Proximity Sensor ## 
+
+### Sensor Information ###
+
 https://www.maxbotix.com/Ultrasonic_Sensors/MB1030.htm?_vsrefdom=adwords&gclid=EAIaIQobChMI8fnPwrGf5wIVi5-zCh19OgQTEAAYASAAEgIvg_D_BwE
 
+### Testing Results ###
 
