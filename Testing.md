@@ -47,3 +47,4 @@ https://www.maxbotix.com/Ultrasonic_Sensors/MB1030.htm?_vsrefdom=adwords&gclid=E
 
 ### Testing Results ###
 
+This sensor reported in its datasheet that the minimum range it supported was 6 inches (e.g. anything within 6 inches of range returned the same value). The test showed this claim to be true. When the ball was within 6 inches of range of the sensor, the sensor returned an output voltage of 0.06V. When the ball was within 12 inches of range, the sensor returned an output voltage of 0.1V. Therefore, this sensor will not work for our applications since we want things on a centimeter granularity (target only a few centimeters away) and this sensor is more for longer ranges (target multiple feet away) with a granularity of a few inches.
