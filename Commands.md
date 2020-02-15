@@ -2,7 +2,7 @@ This wikipage contains a list of all of the commands implemented for the robot. 
 
 ## Drive Commands ##
 1. DefaultDrive - This passes joystick input to a TankDrive drive train. 
-1. TimeForward - This commands drives the robot robot for a certain amount of time (value can be taken in for the testing dashboard if you don't want to use the default value). This command will be used in autonomous mode. 
+1. TimedForward - This commands drives the robot for a certain amount of time (value can be taken in for the testing dashboard if you don't want to use the default value). This command will be used in autonomous mode. 
 
 ## Spinner Commands ##
 1. DeploySpinner - This fires a piston containing the spinner subsystem up. This needs to be done before the other spinner commands are run.
