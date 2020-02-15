@@ -7,9 +7,9 @@ This wikipage contains a list of all of the commands implemented for the robot. 
 ## Spinner Commands ##
 1. DeploySpinner - This fires a piston containing the spinner subsystem up. This needs to be done before the other spinner commands are run.
 1. RetractSpinner - This retracts the piston (pulls the spinner subsystem back down into the robot). 
-1. SpinSpinner3Times - This spins the spinner between 3 and 4 times (starts counting at blue).
+1. SpinSpinner3Times - This spins the spinner between 3 and 4 times (starts counting at blue). Note that the command stops if the color wheel remains at the same color more than a set amount of time.
 1. SpinSpinnerMotorTimed - This spins the spinner motor for a certain amount of time. 
-1. SpinSpinnerToColor - This spins the spinner to a specific color specified in the SmartDashboard.
+1. SpinSpinnerToColor - This spins the spinner to a specific color specified in the SmartDashboard. Note that the command stops if the color wheel remains at the same color more than a set amount of time.
 
 ## Ball Intake Commands ##
 1. SpinIntakeRoller - 
