@@ -1,5 +1,7 @@
 # List of button commands #
 
+It is recommended that you read through the commands wiki page first in order to know what each command does.
+
 **Joystick (for driving related commands) - 4 inputs available**
 
 1. Left Joystick Axis - This controls the left wheels of the robot and is used for driving the robot. 
@@ -19,7 +21,7 @@
 1. Left Bumper - 
 1. Right Trigger - 
 1. Right Bumper - 
-1. Left Axis Stick - 
+1. Left Axis Stick - This is mapped to the defaultTurret command. 
 1. Right Axis Stick - 
 1. Left on D-Pad - 
 1. Right on D-Pad - 
