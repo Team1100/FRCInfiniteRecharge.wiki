@@ -14,3 +14,13 @@ This wikipage contains a list of all of the commands implemented for the robot. 
 ## Ball Intake Commands ##
 1. SpinIntakeRoller - 
 1. SpinConveyor1Timed - 
+1. DefaultIntake - 
+
+## Shooter Commands ##
+1. 
+
+## Turret Commands ##
+1. DefaultTurret - 
+
+## Climber Commands ##
+1. 
