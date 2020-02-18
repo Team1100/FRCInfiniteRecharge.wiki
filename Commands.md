@@ -20,7 +20,7 @@ This wikipage contains a list of all of the commands implemented for the robot. 
 1. 
 
 ## Turret Commands ##
-1. DefaultTurret - 
+1. DefaultTurret - This takes in input from the Xbox controller and rotates the turret based on the input.
 
 ## Climber Commands ##
 1. 
