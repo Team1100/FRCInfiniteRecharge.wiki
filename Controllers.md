@@ -2,9 +2,9 @@
 
 **Joystick (for driving related commands) - 4 inputs available**
 
-1. Left Joystick Axis - 
+1. Left Joystick Axis - This controls the left wheels of the robot and is used for driving the robot. 
 1. Left Trigger - 
-1. Right Joystick Axis - 
+1. Right Joystick Axis - This controls the right wheels of the robot and is used for driving the robot. 
 1. Right Trigger - 
 1. Right Trigger B Button - 
 1. Left and Right - 
